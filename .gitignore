@@ -1,0 +1,18 @@
+# Docker
+mysql_data/
+*.log
+
+# NukeViet cache
+www/assets/cache/
+www/data/cache/
+www/tmp/
+
+# Uploads (nếu không muốn đẩy file người dùng)
+www/uploads/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
